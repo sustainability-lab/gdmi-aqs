@@ -35,7 +35,7 @@ Experiments are conducted on the **monthly surface-level PM₂.₅ dataset** fro
 ### Steps:
 
 1. **Download Raw Data**  
-   Download the raw dataset and place it inside the `raw_data/` directory.
+   Download the raw dataset and place it inside the `raw_data/` directory from [here](https://wustl.app.box.com/s/f05u5x8fph3fw1gs5m8vaix0fheo36qa).
 
 2. **Run Preprocessing Notebooks**  
    Execute the following notebooks in order (found in the `notebooks/` folder):
@@ -99,11 +99,11 @@ results/<model_name>/<exp_name>/
 
 All figure-generating notebooks are in the root:
 
-- **Active Learning Curves (Fig. 2):**  
-  `al_result_plots.ipynb`
-
 - **Case Study (Fig. 1):**  
   `case_study.ipynb`
+
+- **Active Learning Curves (Fig. 2):**  
+  `al_result_plots.ipynb`
 
 - **Qualitative Maps (Fig. 3):**  
   `test_al.ipynb`
