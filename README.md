@@ -1,0 +1,114 @@
+# Scalable Air-Quality Sensor Placement via Gradient-Based Mutual Information Maximization
+
+This repository contains the official implementation for the paper:  
+**"Scalable Air-Quality Sensor Placement via Gradient-Based Mutual Information Maximization"**
+
+This work introduces a gradient-based optimization framework for the Optimal Sensor Placement (OSP) problem in air quality monitoring. By treating sensor coordinates as differentiable parameters, our method can efficiently find high-quality placements in large, continuous spatial domains, overcoming the *scalability* limitations of traditional information-theoretic methods like *Mutual Information*.
+
+---
+
+## Installation
+
+To set up the environment and install the required dependencies, follow these steps:
+
+### 1. Clone the Repository
+
+### 2. Create a Conda Environment (Recommended)
+
+```bash
+conda create -n aqs_env python=3.10
+conda activate aqs_env
+```
+
+### 3. Install Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+---
+
+## Dataset and Preprocessing
+
+Experiments are conducted on the **monthly surface-level PM₂.₅ dataset** from **Washington University in St. Louis (WUSTL)**.
+
+### Steps:
+
+1. **Download Raw Data**  
+   Download the raw dataset and place it inside the `raw_data/` directory.
+
+2. **Run Preprocessing Notebooks**  
+   Execute the following notebooks in order (found in the `notebooks/` folder):
+
+   - `01_preprocess_and_data_split.ipynb`:  
+     Performs land masking (to isolate the Indian subcontinent) and interpolates missing values.
+
+   - `04.5_data_split.ipynb`:  
+     Chronologically splits data into training, validation, and test sets.
+
+   - `04.7_generate_test_mask.ipynb`:  
+     Creates a mask for existing CPCB sensor locations (initial context set).
+
+   - `06_create_scale_dict.ipynb`:  
+     Computes mean and std from the training set and saves them.
+
+Processed files are saved in the `data/` directory.
+
+---
+
+## Usage
+
+### 1. Train Surrogate Models
+
+You can use `run.sh` to train models like TNP-D, GP, and ConvGNP.
+
+#### Using `run.sh`
+
+Modify `run.sh` to set the desired model (e.g., `model=tnpd`) and run:
+
+```bash
+bash run.sh
+```
+
+#### Using `run.py` directly
+
+```bash
+python run.py --mode train --exp_name default --model tnpd --train_batch_size 16 --lr 1e-3 --num_epochs 300 --eval_freq 10
+```
+
+Results and checkpoints are saved in:
+
+```
+results/<model_name>/<exp_name>/
+```
+
+---
+
+### 2. Run Sensor Placement Experiments
+
+- **Proposed Method (GD-MI):**  
+  `al_proposed.ipynb` implements the GD-MI method for sensor placement.
+
+- **Baselines (MaxVar, Random):**  
+  - MaxVar: `al_var.ipynb`  
+  - Random: `al_baseline.ipynb`
+
+---
+
+### 3. Reproduce Paper Figures
+
+All figure-generating notebooks are in the root:
+
+- **Active Learning Curves (Fig. 2):**  
+  `al_result_plots.ipynb`
+
+- **Case Study (Fig. 1):**  
+  `case_study.ipynb`
+
+- **Qualitative Maps (Fig. 3):**  
+  `test_al.ipynb`
+
+- **Scalability Plot:**  
+  `time_comparison.ipynb`
+
+---
