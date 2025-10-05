@@ -115,7 +115,17 @@ All figure-generating notebooks are in the root:
 
 # Corona Dataset Performance Summary (2020-2021)
 
-This table compares the performance of different sensor placement strategies on the Corona dataset covering the COVID-19 peak period from 2020 to 2021.
+This section compares the performance of different sensor placement strategies on the Corona dataset covering the COVID-19 peak period from 2020 to 2021.
+
+## Performance Plots
+
+### RMSE Comparison
+![RMSE Comparison](figures/al_corona_rmse.pdf)
+
+### Predictive Variance Comparison  
+![Variance Comparison](figures/al_corona_variance.pdf)
+
+## Performance Tables
 
 ## RMSE (μg/m³)
 
