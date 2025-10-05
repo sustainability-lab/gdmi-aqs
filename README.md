@@ -113,32 +113,32 @@ All figure-generating notebooks are in the root:
 
 ---
 
-# Corona Dataset Performance Summary (2020-2023)
+# Corona Dataset Performance Summary (2020-2021)
 
-This table compares the performance of different sensor placement strategies on the Corona dataset covering the period from 2020 to 2023.
+This table compares the performance of different sensor placement strategies on the Corona dataset covering the COVID-19 peak period from 2020 to 2021.
 
 ## RMSE (μg/m³)
 
 | Strategy | 10 | 20 | 50 | 100 |
 |----------|----|----|----|----|
-| Baseline | 8.4878 | 8.4878 | 8.4878 | 8.4878 |
-| MaxVar | 7.9901 | 7.7887 | 7.2768 | 6.9796 |
-| GD-MI | 8.0669 ± 0.1270 | 7.8050 ± 0.0973 | 7.1983 ± 0.0671 | 6.6988 ± 0.0600 |
-| Random | 8.2406 ± 0.0863 | 8.0546 ± 0.0575 | 7.6094 ± 0.0714 | 7.1265 ± 0.0757 |
+| Baseline | 8.48 | 8.48 | 8.48 | 8.48 |
+| MaxVar | 8.08 | 7.91 | 7.37 | 7.06 |
+| Random | 8.29 ± 0.08 | 8.13 ± 0.06 | 7.71 ± 0.08 | 7.25 ± 0.07 |
+| GD-MI | 8.14 ± 0.10 | 7.89 ± 0.07 | 7.29 ± 0.08 | 6.81 ± 0.07 |
 
 ## Predictive Variance
 
 | Strategy | 10 | 20 | 50 | 100 |
 |----------|----|----|----|----|
-| Baseline | 0.262931 | 0.262931 | 0.262931 | 0.262931 |
-| MaxVar | 0.228440 | 0.220537 | 0.209702 | 0.203515 |
-| GD-MI | 0.244379 ± 0.005817 | 0.233775 ± 0.009451 | 0.208102 ± 0.005141 | 0.196065 ± 0.001759 |
-| Random | 0.254855 ± 0.007144 | 0.249018 ± 0.007203 | 0.235146 ± 0.004660 | 0.225312 ± 0.001709 |
+| Baseline | 0.26 | 0.26 | 0.26 | 0.26 |
+| MaxVar | 0.22 | 0.22 | 0.21 | 0.20 |
+| Random | 0.25 ± 0.01 | 0.24 ± 0.01 | 0.23 ± 0.00 | 0.22 ± 0.00 |
+| GD-MI | 0.24 ± 0.01 | 0.23 ± 0.01 | 0.20 ± 0.00 | 0.19 ± 0.00 |
 
 **Notes:**
-- **Data Period:** Corona dataset covers 2020-2023 time frame
+- **Data Period:** Corona dataset covers COVID-19 peak period (2020-2021)
 - **Baseline:** Only existing CPCB sensors
 - **MaxVar:** Maximum variance (greedy) strategy
-- **GD-MI:** Gradient descent with mutual information
+- **GD-MI:** Gradient descent with mutual information 
 - **Random:** Random sensor placement 
-- Values shown as mean ± standard deviation where applicable
+- Values shown as mean ± standard deviation where applicable (over 10 fixed seeds)
