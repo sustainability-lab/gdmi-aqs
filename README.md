@@ -120,10 +120,10 @@ This section compares the performance of different sensor placement strategies o
 ## Performance Plots
 
 ### RMSE Comparison
-![RMSE Comparison](figures/al_corona_rmse.pdf)
+![RMSE Comparison](figures/al_corona_rmse.png)
 
 ### Predictive Variance Comparison  
-![Variance Comparison](figures/al_corona_variance.pdf)
+![Variance Comparison](figures/al_corona_variance.png)
 
 ## Performance Tables
 
