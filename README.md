@@ -113,21 +113,28 @@ All figure-generating notebooks are in the root:
 
 ---
 
-# Corona Dataset Performance Summary (2020-2021)
+# Rebuttal
 
-This section compares the performance of different sensor placement strategies on the Corona dataset covering the COVID-19 peak period from 2020 to 2021.
+## Corona Dataset Performance Summary (2020-2021)
 
-## Performance Plots
+- **Data Period:** COVID-19 peak period (2020-2021)
+- **Baseline row:** Only existing CPCB sensors
+- **MaxVar:** Maximum variance (greedy) strategy
+- **GD-MI:** Gradient descent with mutual information 
+- **Random:** Random sensor placement 
+- Values shown as mean ± standard deviation where applicable (over 10 fixed seeds)
 
-### RMSE Comparison
+### Performance Plots
+
+#### RMSE Comparison
 ![RMSE Comparison](figures/al_corona_rmse.png)
 
-### Predictive Variance Comparison  
+#### Predictive Variance Comparison  
 ![Variance Comparison](figures/al_corona_variance.png)
 
-## Performance Tables
+### Performance Tables
 
-## RMSE (μg/m³)
+#### RMSE (μg/m³)
 
 | Strategy | 10 | 20 | 50 | 100 |
 |----------|----|----|----|----|
@@ -136,7 +143,7 @@ This section compares the performance of different sensor placement strategies o
 | Random | 8.29 ± 0.08 | 8.13 ± 0.06 | 7.71 ± 0.08 | 7.25 ± 0.07 |
 | GD-MI | 8.14 ± 0.10 | 7.89 ± 0.07 | 7.29 ± 0.08 | 6.81 ± 0.07 |
 
-## Predictive Variance
+#### Predictive Variance
 
 | Strategy | 10 | 20 | 50 | 100 |
 |----------|----|----|----|----|
@@ -145,10 +152,7 @@ This section compares the performance of different sensor placement strategies o
 | Random | 0.25 ± 0.01 | 0.24 ± 0.01 | 0.23 ± 0.00 | 0.22 ± 0.00 |
 | GD-MI | 0.24 ± 0.01 | 0.23 ± 0.01 | 0.20 ± 0.00 | 0.19 ± 0.00 |
 
-**Notes:**
-- **Data Period:** Corona dataset covers COVID-19 peak period (2020-2021)
-- **Baseline:** Only existing CPCB sensors
-- **MaxVar:** Maximum variance (greedy) strategy
-- **GD-MI:** Gradient descent with mutual information 
-- **Random:** Random sensor placement 
-- Values shown as mean ± standard deviation where applicable (over 10 fixed seeds)
+## Computation times
+The following figure shows computation times for each acqusition strategy overlaid on performance (RMSE) in case study setting.
+
+![](figures/case_study_MP_with_times.png)
