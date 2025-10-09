@@ -175,7 +175,7 @@ Tests 4 population-weighted sensor placement strategies for Bihar, India using T
 
 ## Results
 
-![Population-Weighted Results](figures/population_weighted_case_study_BIHAR.png)
+![Population-Weighted Results](/figures/population_weighted_case_study_BIHAR.png)
 
 ## Key Files
 - **Results**: `Experiment_results/population_weighted_case_study_results.json`
