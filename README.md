@@ -152,7 +152,7 @@ All figure-generating notebooks are in the root:
 | Random | 0.25 ± 0.01 | 0.24 ± 0.01 | 0.23 ± 0.00 | 0.22 ± 0.00 |
 | GD-MI | 0.24 ± 0.01 | 0.23 ± 0.01 | 0.20 ± 0.00 | 0.19 ± 0.00 |
 
-## Computation times
+## p44M_timings
 The following figure shows computation times for each acqusition strategy overlaid on performance (RMSE) in case study setting.
 ![Computation Times](figures/case_study_MP_with_times.png)
 
