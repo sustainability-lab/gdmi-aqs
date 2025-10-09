@@ -154,6 +154,7 @@ All figure-generating notebooks are in the root:
 
 ## Computation times
 The following figure shows computation times for each acqusition strategy overlaid on performance (RMSE) in case study setting.
+![Computation Times](figures/case_study_MP_with_times.png)
 
 # Population-Weighted Sensor Placement Experiment (PopulationAwareModelling.ipynb)
 
