@@ -187,7 +187,7 @@ The following figure shows computation times for each acqusition strategy overla
  -->
 
 ## WVQT_PM10
-![](figures/00tmp_pm10.png)
+![](figures/00tmp_delhi_pm10.png)
 
 ## mbbU_mp_50
 ![](figures/00tmp.png)
