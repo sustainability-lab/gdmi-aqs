@@ -119,10 +119,10 @@ All figure-generating notebooks are in the root:
 
 - **Data Period:** COVID-19 peak period (2020-2021)
 - **Baseline row:** Only existing CPCB sensors
-- **MaxVar:** Maximum variance (greedy) strategy
+- **MaxVar:** Maximum variance strategy
 - **GD-MI:** Gradient descent with mutual information 
 - **Random:** Random sensor placement 
-- Values shown as mean ± standard deviation where applicable (over 10 fixed seeds)
+- Values shown as mean ± standard deviation where applicable (over 5 fixed seeds)
 
 ### Performance Plots
 
@@ -157,6 +157,12 @@ The following figure shows computation times for each acqusition strategy overla
 ![Computation Times](figures/case_study_MP_with_times.png)
 
 ## WVQT_GP
+* Training region: Our pre-trained model on India
+* Deployment region: Slightly bigger region over New Delhi
+* Model: Gaussian process
+* Initial deployments: 49
+* Total grid locations: 756
+* New deployments: 50
 
 ![](figures/delhi_region.png)
 ![](figures/00tmp_delhi_gp.png)
@@ -187,7 +193,18 @@ The following figure shows computation times for each acqusition strategy overla
  -->
 
 ## WVQT_PM10
+
+* Dataset: PM10 dataset from [LongPMInd](https://zenodo.org/records/14557027)
+* Training region: Full India
+* Training years: 1998 to 2008 (both inclusive)
+* Validation years: 2009 to 2010 (both inclusive)
+* Test years: 2011 to 2019 (both inclusive)
+* Deployment region: Slightly bigger region over Delhi.
+
+![](figures/delhi_region.png)
 ![](figures/00tmp_delhi_pm10.png)
 
 ## mbbU_mp_50
+MP (case study) deployment run for 50 deployments.
+
 ![](figures/00tmp.png)
