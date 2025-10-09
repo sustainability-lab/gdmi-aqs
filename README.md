@@ -156,20 +156,16 @@ All figure-generating notebooks are in the root:
 The following figure shows computation times for each acqusition strategy overlaid on performance (RMSE) in case study setting.
 ![Computation Times](figures/case_study_MP_with_times.png)
 
-## mbbU_mp_50
-![](figures/00tmp.png)
-
 ## WVQT_GP
 
 ![](figures/delhi_region.png)
 ![](figures/00tmp_delhi_gp.png)
 
-# Population-Weighted Sensor Placement Experiment (PopulationAwareModelling.ipynb)
+## WVQT_Population
 
-## Experiment Overview
-Tests 4 population-weighted sensor placement strategies for Bihar, India using TNPD neural process model.
+<!-- ## Experiment Overview -->
 
-## Strategies Tested
+<!-- ## Strategies Tested
 1. **Population-Weighted Maximum Variance** - Sequential greedy selection
 2. **Population-Weighted Mutual Information** - Information gain optimization  
 3. **Population-Weighted Gradient Descent** - Continuous coordinate optimization
@@ -181,10 +177,17 @@ Tests 4 population-weighted sensor placement strategies for Bihar, India using T
 - **Evaluation**: Population-weighted RMSE
 - **Population Data**: LandScan (99th percentile capped)
 
-## Results
+## Results -->
 
-![Population-Weighted Results](figures/population_weighted_case_study_BIHAR.png)
+![Population Weighted Results](figures/population_weighted_case_study_BIHAR.png)
 
-## Key Files
+<!-- ## Key Files
 - **Results**: `Experiment_results/population_weighted_case_study_results.json`
 - **Figure**: `figures/population_weighted_case_study_BIHAR.png`
+ -->
+
+## WVQT_PM10
+
+
+## mbbU_mp_50
+![](figures/00tmp.png)
