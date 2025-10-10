@@ -171,7 +171,7 @@ The following figure shows computation times for each acqusition strategy overla
 
 <!-- ## Experiment Overview -->
 
-<!-- ## Strategies Tested
+## Strategies Tested
 1. **Population-Weighted Maximum Variance** - Sequential greedy selection
 2. **Population-Weighted Mutual Information** - Information gain optimization  
 3. **Population-Weighted Gradient Descent** - Continuous coordinate optimization
@@ -183,14 +183,13 @@ The following figure shows computation times for each acqusition strategy overla
 - **Evaluation**: Population-weighted RMSE
 - **Population Data**: LandScan (99th percentile capped)
 
-## Results -->
+## Results
 
 ![Population Weighted Results](figures/population_weighted_case_study_BIHAR.png)
 
-<!-- ## Key Files
+### Key Files
 - **Results**: `Experiment_results/population_weighted_case_study_results.json`
 - **Figure**: `figures/population_weighted_case_study_BIHAR.png`
- -->
 
 ## WVQT_PM10
 
